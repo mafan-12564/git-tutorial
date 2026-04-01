@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Todo List</h1>
+      <p class="subtitle">记录你的每一件事</p>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="添加新任务..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit" id="add-btn">添加</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="active">待完成</button>
+      <button class="filter-btn" data-filter="completed">已完成</button>
+    </div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <footer id="todo-footer" class="todo-footer hidden">
+      <span id="todo-count"></span>
+      <button id="clear-completed" class="clear-btn">清除已完成</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
